@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Internships</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            background: #f7f7fe;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            color: #222;
+            margin: 0;
+            padding: 0;
+        }
+        h1 {
+            text-align: center;
+            font-size: 2.3rem;
+            margin: 38px 0 28px 0;
+            letter-spacing: 1px;
+            color: #39238A;
+        }
+        .grid {
+            max-width: 1050px;
+            margin: 0 auto 40px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px,1fr));
+            gap: 28px;
+            padding: 0 2vw;
+        }
+        .card {
+            background: #ffffff;
+            border-radius: 16px;
+            box-shadow: 0 4px 20px rgba(90,50,200,0.09);
+            padding: 28px 22px 20px 22px;
+            position: relative;
+            min-height: 260px;
+            transition: box-shadow 0.19s;
+        }
+        .card:hover {
+            box-shadow: 0 10px 26px rgba(90,50,200,0.14);
+        }
+        .card-title {
+            font-size: 1.18rem;
+            font-weight: 700;
+            margin-bottom: 15px;
+            color: #5f2aa6;
+        }
+        .card ul {
+            color: #444;
+            font-size: 0.99rem;
+            padding-left: 19px;
+            margin-bottom: 14px;
+        }
+        .btn {
+            display: inline-block;
+            background: linear-gradient(90deg,#6a37d7 10%, #e245a4 90%);
+            color: #fff;
+            border: none;
+            border-radius: 6px;
+            padding: 8px 20px;
+            font-size: 1rem;
+            font-weight: 600;
+            margin-bottom: 3px;
+            cursor: pointer;
+            box-shadow: 0 2px 8px rgba(144,72,236,0.08);
+            transition: background 0.18s;
+        }
+        .btn:hover {
+            background: linear-gradient(90deg, #e245a4 10%, #6a37d7 90%);
+        }
+        .details {
+            display: none;
+            background: #f4f0fa;
+            border-radius: 7px;
+            padding: 12px 15px 10px 15px;
+            margin-top: 11px;
+            font-size: 0.97rem;
+            animation: fadein 0.3s;
+        }
+        .card.open .details {
+            display: block;
+        }
+        @keyframes fadein {
+            0% { opacity:0; transform:translateY(20px);}
+            100% {opacity:1; transform:translateY(0);}
+        }
+        @media (max-width: 700px) {
+            .grid { padding: 0 0.7vw;}
+            .card { padding: 20px 10px 15px 10px;}
+        }
+    </style>
+</head>
+<body>
+    <h1>Internships</h1>
+    <div class="grid">
+
+        <div class="card">
+            <div class="card-title">Web Development Internship Program</div>
+            <ul>
+                <li>Duration: 1 month/2 months</li>
+                <li>Location: Virtual</li>
+                <li>Stipend: None</li>
+                <li>Start date: 05/11/2023</li>
+            </ul>
+            <button class="btn" onclick="toggleDetails(this)">View Details</button>
+            <div class="details">
+                <strong>What you'll learn:</strong>
+                <ul>
+                    <li>Modern HTML, CSS, and responsive design</li>
+                    <li>JavaScript fundamentals and frameworks</li>
+                    <li>Hands-on project building real websites</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-title">App Development Internship Program</div>
+            <ul>
+                <li>Duration: 1 month/2 months</li>
+                <li>Location: Virtual</li>
+                <li>Stipend: None</li>
+                <li>Start date: 05/11/2023</li>
+            </ul>
+            <button class="btn" onclick="toggleDetails(this)">View Details</button>
+            <div class="details">
+                <strong>What you'll learn:</strong>
+                <ul>
+                    <li>Building Android and iOS apps</li>
+                    <li>UI/UX design for mobile interfaces</li>
+                    <li>Backend integration for mobile solutions</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-title">Python Programming Internship Program</div>
+            <ul>
+                <li>Duration: 1 month/2 months</li>
+                <li>Location: Virtual</li>
+                <li>Stipend: None</li>
+                <li>Start date: 05/11/2023</li>
+            </ul>
+            <button class="btn" onclick="toggleDetails(this)">View Details</button>
+            <div class="details">
+                <strong>What you'll learn:</strong>
+                <ul>
+                    <li>Core Python programming concepts</li>
+                    <li>Data analysis and basic automation</li>
+                    <li>Mini-projects to practice scripting</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-title">Java Programming Internship Program</div>
+            <ul>
+                <li>Duration: 1 month/2 months</li>
+                <li>Location: Virtual</li>
+                <li>Stipend: None</li>
+                <li>Start date: 05/11/2023</li>
+            </ul>
+            <button class="btn" onclick="toggleDetails(this)">View Details</button>
+            <div class="details">
+                <strong>What you'll learn:</strong>
+                <ul>
+                    <li>Java language basics and OOP principles</li>
+                    <li>Building console and GUI applications</li>
+                    <li>Project-based learning and team coding</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-title">Data Science Internship Program</div>
+            <ul>
+                <li>Duration: 2 months</li>
+                <li>Location: Virtual</li>
+                <li>Stipend: None</li>
+                <li>Start date: 01/12/2023</li>
+            </ul>
+            <button class="btn" onclick="toggleDetails(this)">View Details</button>
+            <div class="details">
+                <strong>What you'll learn:</strong>
+                <ul>
+                    <li>Intro to machine learning algorithms</li>
+                    <li>Pandas, NumPy, data visualization</li>
+                    <li>Real-world data projects and analysis</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-title">Cybersecurity Internship Program</div>
+            <ul>
+                <li>Duration: 1 month</li>
+                <li>Location: Virtual</li>
+                <li>Stipend: None</li>
+                <li>Start date: 15/12/2023</li>
+            </ul>
+            <button class="btn" onclick="toggleDetails(this)">View Details</button>
+            <div class="details">
+                <strong>What you'll learn:</strong>
+                <ul>
+                    <li>Security basics and digital safety</li>
+                    <li>Vulnerability scanning and ethical hacking</li>
+                    <li>Simulated incident response scenarios</li>
+                </ul>
+            </div>
+        </div>
+
+    </div>
+    <script>
+        function toggleDetails(btn) {
+            const card = btn.parentElement;
+            card.classList.toggle('open');
+            // Optional: Update button text
+            if(card.classList.contains('open')){
+                btn.textContent = "Hide Details";
+            } else {
+                btn.textContent = "View Details";
+            }
+        }
+    </script>
+</body>
+</html>
